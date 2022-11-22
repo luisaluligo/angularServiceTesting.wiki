@@ -28,7 +28,7 @@ El Unit Testing, consiste en probar pequeñas unidades de código de los compone
 
 # Herramientas
 
-Las herramienatas utilizar son :
+Las herramientas a utilizar son :
 
 **Jasmine**
 
